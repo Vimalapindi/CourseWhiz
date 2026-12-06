@@ -6,7 +6,7 @@ CourseWhiz is an AI-powered learning platform designed to help students study sm
 
 - **Frontend Application:** [CourseWhiz Live](https://course-whiz-alpha.vercel.app/)
 - **Backend API:** [CourseWhiz Backend](https://coursewhiz-2ow8.onrender.com)
-- **GitHub Repository:** [View Source Code](https://github.com/Narasimha-Naidu-Madireddy/CourseWhiz)
+- **GitHub Repository:** [View Source Code](https://github.com/Vimalapindi/CourseWhiz)
 
 ## 🚀 Features
 
